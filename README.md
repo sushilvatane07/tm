@@ -1,4 +1,4 @@
-# TrustShare — Secure File-Sharing System
+#TrustShare — Secure File-Sharing System
 
 TrustShare is a secure file-sharing platform that allows users to upload, store, and share files safely through encrypted access mechanisms. It supports secure file uploads, server-side AES-256 encrypted storage, controlled sharing permissions, temporary access links, download tracking, audit logging, and authentication-based access control.
 
@@ -6,7 +6,7 @@ Built for organizations, educational institutions, businesses, secure document e
 
 ---
 
-## Table of Contents
+##Table of Contents
 
 - [Objective](#objective)
 - [Architecture](#architecture)
@@ -20,7 +20,7 @@ Built for organizations, educational institutions, businesses, secure document e
 
 ---
 
-## Objective
+##Objective
 
 Build a secure file-sharing and document management platform with the following outcomes:
 
@@ -35,7 +35,7 @@ Build a secure file-sharing and document management platform with the following 
 
 ---
 
-## Architecture
+##Architecture
 
 **High-level layers:**
 
@@ -48,7 +48,7 @@ Build a secure file-sharing and document management platform with the following 
 - **Monitoring & Security:** SIEM, IDS/IPS, alert engine, audit & compliance reports, ML-based anomaly detection
 - **Infrastructure:** Docker, Kubernetes, NGINX, CI/CD (GitHub Actions), AWS/Azure, Prometheus + Grafana
 
-### Encryption Workflow (Server-Side Encryption)
+###Encryption Workflow (Server-Side Encryption)
 
 1. User uploads a file via the web app over HTTPS.
 2. FastAPI validates file type, size, and permissions.
@@ -71,64 +71,64 @@ Build a secure file-sharing and document management platform with the following 
 
 ## Modules
 
-### 1. User Authentication
+###1. User Authentication
 - Registration & login, MFA, password recovery, session management, JWT, OAuth2
 
-### 2. File Management
+###2. File Management
 - Secure upload, categorization, folder management, search/filtering, versioning, metadata management
 
-### 3. Secure Sharing
+###3. Secure Sharing
 - Shareable secure links, permission management, temporary access expiration, access-level configuration, download restrictions, share activity monitoring
 
-### 4. Encryption & Security
+###4. Encryption & Security
 - AES-256 encryption, HTTPS/TLS, JWT + OAuth2 auth, RBAC, temporary share links, download tracking, audit logging, secure token generation, key rotation
 
-### 5. Access Monitoring
+###5. Access Monitoring
 - Download tracking, file access history, login activity monitoring, audit logs, security event monitoring, suspicious activity detection
 
-### 6. Notifications
+###6. Notifications
 - File-sharing notifications, access alerts, security warnings, email notifications, download notifications, expiration reminders
 
-### 7. Analytics Dashboard
+###7. Analytics Dashboard
 - **File Analytics:** storage usage, upload reports, download analytics, sharing activity reports
 - **Security Dashboard:** login monitoring, unauthorized access attempts, security events, audit monitoring
 - **Admin Dashboard:** user activity, storage utilization, security analytics, sharing reports, system monitoring
 
 ---
 
-## Tech Stack
+##Tech Stack
 
 **Backend**
-- Python, FastAPI, SQLAlchemy, Pydantic, Alembic, Uvicorn, Cryptography library, Redis
-
+- Python, FastAPI,Uvicorn, Cryptography library ,Supabase Authentication 
+ 
 **Frontend**
-- React.js / Next.js, Tailwind CSS, Axios, JWT Authentication
+- React.js, Tailwind CSS
 
 **Databases**
-- PostgreSQL, MongoDB, Redis
+- PostgreSQL
 
 **Security & Encryption**
-- JWT Authentication, OAuth2, AES-256 Encryption, bcrypt Password Hashing, HTTPS/TLS, Secure Token Generation
+- JWT Authentication, AES-256 Encryption, bcrypt Password Hashing, HTTPS/TLS, Secure Token Generation
 
 **Cloud & Storage**
-- AWS S3, Azure Blob Storage, Docker, AWS / Azure
+- AWS S3, Docker
 
 **Dev & Deployment Tools**
-- VS Code, Git + GitHub, Docker & Docker Compose, AWS / Azure, Postman, Monitoring & Logging tools (Prometheus + Grafana)
+- VS Code, Git + GitHub, Docker & Docker Compose, AWS, Postman, Monitoring & Logging tools ( Render )
 
 ---
 
-## Getting Started
+##Getting Started
 
 > Fill in these sections once initial setup is complete.
 
-### Prerequisites
+###Prerequisites
 - Python 3.11+
 - Node.js 18+
 - Docker & Docker Compose
-- PostgreSQL, MongoDB, Redis (or run via Docker Compose)
+- PostgreSQL, Redis (or run via Docker Compose)
 
-### Installation
+###Installation
 
 ```bash
 # Clone the repository
@@ -146,22 +146,16 @@ cd ../frontend
 npm install
 ```
 
-### Environment Variables
+###Environment Variables
 
 Create a `.env` file in the backend directory with (example):
 
 ```
 DATABASE_URL=postgresql://user:password@localhost:5432/trustshare
-MONGO_URI=mongodb://localhost:27017/trustshare
-REDIS_URL=redis://localhost:6379
 JWT_SECRET_KEY=change-me
-AES_ENCRYPTION_KEY=change-me
-AWS_ACCESS_KEY_ID=
-AWS_SECRET_ACCESS_KEY=
-AWS_S3_BUCKET=
 ```
 
-### Running Locally
+###Running Locally
 
 ```bash
 # Using Docker Compose
@@ -174,7 +168,7 @@ npm run dev                     # frontend
 
 ---
 
-## Project Roadmap
+##Project Roadmap
 
 | Milestone | Weeks | Focus |
 |---|---|---|
@@ -185,7 +179,7 @@ npm run dev                     # frontend
 
 ---
 
-## Evaluation Criteria
+##Evaluation Criteria
 
 **Milestone 1 (Week 2)**
 - Project initialization and architecture setup completed
@@ -213,7 +207,7 @@ npm run dev                     # frontend
 
 ---
 
-## Performance Metrics
+##Performance Metrics
 
 **Security**
 - Encryption/decryption speed
@@ -229,7 +223,7 @@ npm run dev                     # frontend
 
 ---
 
-## Contributing
+##Contributing
 
 1. Fork the repo and create a feature branch: `git checkout -b feature/your-feature`
 2. Commit your changes with clear messages
@@ -238,8 +232,9 @@ npm run dev                     # frontend
 
 ---
 
-## License
+##License
 
-Add your team's chosen license here (e.g., MIT).
-#   t s  
+ MIT
+
+ 
  
